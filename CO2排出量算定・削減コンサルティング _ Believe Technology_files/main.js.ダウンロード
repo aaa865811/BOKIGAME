@@ -1,0 +1,15 @@
+function supportSlider(){
+  const supportThumbnail = new Swiper(".support-slider-thumbnail", {
+      slidesPerView: 3,
+    });
+    const supportSlider = new Swiper(".js-support-swiper", {
+      loop: true,
+      thumbs: {
+          swiper: supportThumbnail,
+      },
+    });
+}
+
+$(function () {
+  supportSlider();
+});
